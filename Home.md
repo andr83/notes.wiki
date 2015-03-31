@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+[Docker tips](https://github.com/andr83/notes/wiki/Docker-tips)
